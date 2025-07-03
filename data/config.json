@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "pandas-query-mcp": {
+      "command": "uvx",
+      "args": [
+        "pandas-query-mcp",
+        "--file",
+        "/app/etc/data.xlsx",
+        "--sheet",
+        "1"
+      ],
+      "alwaysAllow": [
+        "describe",
+        "head",
+        "tail",
+        "query"
+      ],
+      "disabled": false
+    }
+  }
+}
